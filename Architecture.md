@@ -5,7 +5,7 @@ The Tickethic solution is divided into four main bounded contexts:
 2. **Accounting**: This context is responsible for tracking financial transactions, revenue sharing, and ensuring transparent distribution of funds between artists and event organizers.
 3. **Others**: This context includes any additional services or functionalities that support the main operations of the Tickethic platform, such as gamifications, notifications, and analytics.
 
-![Bounded contexts architecture](./images/diagrams/Architectures-Bounded%20contexts.svg)
+![Bounded contexts architecture](./images/diagrams/Architectures%20diagrams-Bounded%20contexts.svg)
 
 ## Contract Architecture
 The smart contract architecture of Tickethic is designed to ensure modularity, security, and ease of maintenance. The main contracts include:
@@ -19,7 +19,7 @@ The deployment architecture of Tickethic is designed to ensure scalability, secu
 - **Frontend (DApp)**: A Next.js application that serves as the user interface for artists, event organizers, and attendees. It interacts with the smart contracts on the blockchain.
 - **Back for front (BFF)**: This service handle off-chain operations, such as user authentication, data storage, and integration with third-party services.
 - **Blockchain Network**: The smart contracts are deployed on a compatible EVM blockchain, such as Polygon Amoy testnet, to leverage its scalability and low transaction costs.
-  ![Architecture](./images/diagrams/Architectures-Architecture.svg)
+  ![Architecture](./images/diagrams/Architectures%20diagrams-Architecture.svg)
 
 ### Evolutions
 The architecture is subject to change as the project evolves. Future enhancements may include:
